@@ -15,3 +15,5 @@ Intensity, Number Attribute, --Controls the Intensity of the Light.
 Range, Number Attribute. --Controls the Range of the Light.
 
 *Now insert a Tag for the Light Receiver(Part that Receives the Light) Called "LightReceiver", your done!
+
+#Showcase of the System:
