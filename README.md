@@ -20,3 +20,6 @@ Range, Number Attribute. --Controls the Range of the Light.
 #Showcase of the System:
 
 <img width="495" height="361" alt="Captura de tela 2026-11-30 193554" src="https://github.com/user-attachments/assets/22b4ff31-9393-4300-af26-be85998a340c" />
+
+#The bugs :(
+so i was testing it and i found some bugs, shadows bugging out.
