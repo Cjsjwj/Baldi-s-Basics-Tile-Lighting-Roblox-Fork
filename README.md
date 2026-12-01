@@ -7,7 +7,7 @@ This is a Fork of a Roblox Script from: "SakyceWasTaken", it adds more Things, S
 It is a lighting System that Recreates the Baldi's Basics Lighting style or Minecraft, i just created an Fork of that for fun.
 #How to setup this thing
 
-First: Download the Place file, Second: Grab the LightingSystem in StarterCharacterScripts, Third: Insert in StarterCharacterScripts in your Game. your done :)
+First: Download the Place file, Second: Grab the LightingSystem in StarterGui, Third: Insert in StarterGui in your Game. your done :)
 #How to use it
 
 Insert a Tag for the Light Emitter, Called("LightEmmiter"), now Insert these Attributes:
