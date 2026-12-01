@@ -7,7 +7,7 @@ This is a Fork of a Roblox Script from: "SakyceWasTaken", it adds more Things, S
 It is a lighting System that Recreates the Baldi's Basics Lighting style or Minecraft, i just created an Fork of that for fun.
 #How to setup this thing
 
-First: Download the LuauFile, Second: Insert in StarterGui in your Game[IF!! it got imported as ServerScript change the Runcontext to Client]. your done :)
+First: Download the LuauFile, Second: Insert in StarterGui in your Game[IF!! it got imported as ServerScript then Create a New localScript with the Same name as the Downloaded lua file, and copy and paste the code inside to the LocalScript]. your done :)
 #How to use it
 
 Insert a Tag for the Light Emitter, Called("LightEmitter"), now Insert these Attributes:
