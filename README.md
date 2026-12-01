@@ -14,6 +14,7 @@ Insert a Tag for the Light Emitter, Called("LightEmitter"), now Insert these Att
 Color, Color3 Attribute, --Controls light Color.
 Intensity, Number Attribute, --Controls the Intensity of the Light.
 Range, Number Attribute. --Controls the Range of the Light.
+*BONUS: You can create Shadow with LightEmitters!! just set the intensity to 0, and Color3 to 255,255,255 :D
 
 *Now insert a Tag for the Light Receiver(Part that Receives the Light) Called "LightReceiver", your done!
 
