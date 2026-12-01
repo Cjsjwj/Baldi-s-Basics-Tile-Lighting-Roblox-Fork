@@ -10,7 +10,7 @@ It is a lighting System that Recreates the Baldi's Basics Lighting style or Mine
 First: Download the LuauFile, Second: Insert in StarterGui in your Game[IF!! it got imported as ServerScript change the Runcontext to Client]. your done :)
 #How to use it
 
-Insert a Tag for the Light Emitter, Called("LightEmmiter"), now Insert these Attributes:
+Insert a Tag for the Light Emitter, Called("LightEmitter"), now Insert these Attributes:
 Color, Color3 Attribute, --Controls light Color.
 Intensity, Number Attribute, --Controls the Intensity of the Light.
 Range, Number Attribute. --Controls the Range of the Light.
