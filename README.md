@@ -15,9 +15,7 @@ Insert a Tag for the Light Emitter, Called("LightEmitter"), now Insert these Att
 *BONUS: You can create Shadow with LightEmitters!! just set the intensity to 0, and Color3 to 255,255,255 :D
 
 *Now insert a Tag for the Light Receiver(Part that Receives the Light) Called "LightReceiver", your done!
-
-#The bugs :(
-so i was testing it and i found some bugs, shadows bugging out.
+[Note: please do not set it to a Range that makes it look weird[only if you want] for making it good.]
 
 #Showcase of the System:
 
