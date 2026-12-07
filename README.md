@@ -12,10 +12,8 @@ First: Download the LuauFile, Second: Insert in StarterGui in your Game[IF!! it 
 
 Insert a Tag for the Light Emitter, Called("LightEmitter"), now Insert these Attributes:
 <img width="352" height="134" alt="Captura de tela 2026-12-01 135228" src="https://github.com/user-attachments/assets/538d41aa-f27d-4525-af9c-209494aa2145" />
-*BONUS: You can create Shadow with LightEmitters!! just set the intensity to 0, and Color3 to 255,255,255 :D
-
 *Now insert a Tag for the Light Receiver(Part that Receives the Light) Called "LightReceiver", your done!
-[Note: please do not set it to a Range that makes it look weird[only if you want] for making it good.]
+*BONUS: You can create Shadow with LightEmitters!! just set the intensity to 0, and Color3 to 255,255,255 :D
 
 #Showcase of the System:
 
